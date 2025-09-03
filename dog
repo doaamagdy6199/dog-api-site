@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1> Random Dog Picture</h1>
+    <button onclick="getDog()">Get New Dog</button>
+    <div id="dog-container">
+        <img id="dog-img" src="" alt="Dog Image">
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
